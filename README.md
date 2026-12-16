@@ -64,6 +64,7 @@ A curated, structured reference of **130+ game engines, pixel-art editors, 3D mo
 | [Free Texture Packer](https://free-tex-packer.com) | Free (MIT) | MIT | MIT open-source sprite sheet & JSON atlas packer (Web/CLI) | [Details](https://gamedevdb.com/tools/free-tex-packer) |
 | [Krita](https://krita.org) | Free (GPL-3.0) | GPL-3.0 | GPL digital painting suite with seamless wrap-around mode | [Details](https://gamedevdb.com/tools/krita) |
 | [LibreSprite](https://libresprite.github.io) | Free (GPL-2.0) | GPL-2.0 | Free GPL-2.0 open-source animated sprite & pixel editor | [Details](https://gamedevdb.com/tools/libresprite) |
+| [PixelArtHive](https://pixelarthive.com/pixel-art-upscaler) | Free | [Site terms](https://pixelarthive.com/terms) | Browser-local integer scaling with crisp edges for pixel art and game sprites | — |
 | [Pixelorama](https://orama-interactive.itch.io/pixelorama) | Free (MIT) | MIT | MIT open-source pixel art & sprite studio built in Godot | [Details](https://gamedevdb.com/tools/pixelorama) |
 | [TexturePacker](https://www.codeandweb.com/texturepacker) | $49.95 once | Proprietary | Polygon sprite-sheet packer, normal map & ASTC/BC7 CLI | [Details](https://gamedevdb.com/tools/texturepacker) |
 

@@ -1,7 +1,7 @@
 # Awesome Indie GameDev Tools (2026)
 
 [![Curated by GameDevDB](https://img.shields.io/badge/Catalog-GameDevDB-2563eb.svg)](https://gamedevdb.com)
-[![Tools Indexed](https://img.shields.io/badge/Tools-136+-16a34a.svg)](https://gamedevdb.com/tools)
+[![Tools Indexed](https://img.shields.io/badge/Tools-137+-16a34a.svg)](https://gamedevdb.com/tools)
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC--BY--4.0-lightgrey.svg)](LICENSE)
 
 A curated, structured reference of **130+ game engines, pixel-art editors, 3D modeling suites, audio tools, shader/VFX utilities, and indie publishing tooling**, tagged with license model, pricing tier, and engine compatibility.
@@ -13,7 +13,7 @@ A curated, structured reference of **130+ game engines, pixel-art editors, 3D mo
 
 ## Table of Contents
 
-- [Game Engines & Frameworks](#game-engines-frameworks) (23)
+- [Game Engines & Frameworks](#game-engines-frameworks) (24)
 - [2D Sprites, Pixel Art & Tilemaps](#2d-sprites-pixel-art-tilemaps) (8)
 - [3D Modeling, Sculpting & Voxels](#3d-modeling-sculpting-voxels) (14)
 - [Materials, PBR Textures & Baking](#materials-pbr-textures-baking) (8)
@@ -47,6 +47,7 @@ A curated, structured reference of **130+ game engines, pixel-art editors, 3D mo
 | [Pyxel](https://kitao.github.io/pyxel/) | Free (MIT) | MIT | MIT retro pixel game engine for Python with WASM export | [Details](https://gamedevdb.com/tools/pyxel) |
 | [raylib](https://www.raylib.com) | Free (zlib) | zlib | Simple, zero-dependency C99 library for 2D and 3D games | [Details](https://gamedevdb.com/tools/raylib) |
 | [Rosebud AI](https://rosebud.ai) | Free / $12/mo Indie | Proprietary (User Owns Code) | Browser AI game builder generating Phaser & Three.js code | [Details](https://gamedevdb.com/tools/rosebud-ai) |
+| [Seele AI](https://www.seeles.ai/) | Free tier / paid plans | Proprietary (Pro or higher for commercial use) | Build a playable game from prompts and iterate on mechanics and assets in chat | [Terms](https://www.seeles.ai/terms-of-service) |
 | [Three.js](https://threejs.org) | Free (MIT) | MIT | Ubiquitous MIT 3D WebGL2 and WebGPU JavaScript library | [Details](https://gamedevdb.com/tools/threejs) |
 | [TIC-80](https://tic80.com) | Free (MIT) | MIT | MIT open-source 240x136 widescreen retro fantasy computer | [Details](https://gamedevdb.com/tools/tic-80) |
 | [Unity](https://unity.com) | Free <$200k / $2,200/yr Pro | Proprietary | Cross-platform C# 2D, 3D, mobile, VR, and console engine | [Details](https://gamedevdb.com/tools/unity) |

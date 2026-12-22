@@ -169,6 +169,7 @@ A curated, structured reference of **130+ game engines, pixel-art editors, 3D mo
 | [ink (by Inkle)](https://www.inklestudios.com/ink/) | Free (MIT) | MIT | MIT narrative scripting language behind 80 Days & Inkle RPGs | [Details](https://gamedevdb.com/tools/ink) |
 | [Inworld AI](https://inworld.ai) | Free dev tier / Usage API | Proprietary SDK | Low-latency guardrailed AI NPC character engine & TTS SDK | [Details](https://gamedevdb.com/tools/inworld-ai) |
 | [inZOI](https://playinzoi.com) | $39.99 | Commercial Game | Unreal Engine 5 life sim with on-device Smart Zoi AI NPCs | [Details](https://gamedevdb.com/tools/inzoi) |
+| [Quarry](https://thestoryshack.com/writer/interactive-story-maker/) | Freemium / $5 per month | Proprietary | Prototype branching dialogue and play through choices in a browser | — |
 | [Suck Up!](https://www.playsuckup.com) | $14.99 | Commercial Game | Comedic vampire disguise game powered by live AI voice NPCs | [Details](https://gamedevdb.com/tools/suck-up) |
 | [Twine](https://twinery.org) | Free (GPL-3.0) | GPL-3.0 | GPL visual hypertext story mapper & interactive fiction tool | [Details](https://gamedevdb.com/tools/twine) |
 | [Vaudeville](https://store.steampowered.com/app/2240920/Vaudeville/) | $9.99 | Commercial Game | Real-time AI whodunit murder mystery with voice interrogation | [Details](https://gamedevdb.com/tools/vaudeville) |

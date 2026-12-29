@@ -192,6 +192,7 @@ A curated, structured reference of **130+ game engines, pixel-art editors, 3D mo
 | [presskit.html](https://pixelnest.io/presskit.html/) | Free (MIT) | MIT | MIT static HTML generator for Rami Ismail's presskit() spec | [Details](https://gamedevdb.com/tools/presskit-html) |
 | [Regression Games](https://regression.gg) | Free Open SDK / Studio CI | Apache-2.0 SDK | Open-SDK automated functional QA & playtest bots for Unity | [Details](https://gamedevdb.com/tools/regression-games) |
 | [RenderDoc](https://renderdoc.org) | Free (MIT) | MIT | Essential MIT single-frame GPU draw-call & shader debugger | [Details](https://gamedevdb.com/tools/renderdoc) |
+| [SteamPageAudit](https://steampageaudit.com) | Free / $29 one-time report / $149 human review | Proprietary | Free Steam store page audit score and top issue without signup; paid report benchmarks percentile vs 596 unreleased games and estimates sales from wishlists/followers (x7-x20) | — |
 | [Tracy Profiler](https://github.com/wolfpld/tracy) | Free (BSD-3-Clause) | BSD-3-Clause | Nanosecond-resolution BSD real-time CPU & GPU frame profiler | [Details](https://gamedevdb.com/tools/tracy-profiler) |
 | [VG Insights](https://vginsights.com) | Free / $29/mo Indie | Proprietary | Steam market intelligence, sub-genre & wishlist benchmarks | [Details](https://gamedevdb.com/tools/vginsights) |
 
